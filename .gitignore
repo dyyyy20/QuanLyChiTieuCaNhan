@@ -1,0 +1,22 @@
+# Thu muc bien dich trung gian cua CMake
+Build/
+
+# File thuc thi va thu vien Qt / UCRT64 tu sinh khi chay BienDich.bat
+*.exe
+*.dll
+Main/generic/
+Main/imageformats/
+Main/networkinformation/
+Main/platforms/
+Main/styles/
+Main/tls/
+
+# Du lieu ca nhan sinh ra khi chay thu (giu lai thu muc rong Main/DuLieu/)
+Main/DuLieu/*
+!Main/DuLieu/.gitkeep
+
+# Tep tam he dieu hanh va IDE
+.vscode/
+*.user
+Thumbs.db
+.DS_Store
