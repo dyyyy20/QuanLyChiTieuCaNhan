@@ -21,7 +21,6 @@ KetQuaSoSanhHaiThang soSanhHaiThang(const DanhSachGiaoDich& ds, int thangMot, in
     // 5. Tinh phanTramThayDoiChi (neu tongChiThangMot > 0 thi (chenhLechChi / tongChiThangMot) * 100.0).
     // 6. Tra ve ketQua.
 
-    
     (void)ds;
 
     KetQuaSoSanhHaiThang ketQua;
